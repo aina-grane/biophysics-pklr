@@ -1,0 +1,15 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: batch
+Output type: AnalyseComplex
+Pdb	Group1	Group2	IntraclashesGroup1	IntraclashesGroup2	Interaction Energy	Backbone Hbond	Sidechain Hbond	Van der Waals	Electrostatics	Solvation Polar	Solvation Hydrophobic	Van der Waals clashes	entropy sidechain	entropy mainchain	sloop_entropy	mloop_entropy	cis_bond	torsional clash	backbone clash	helix dipole	water bridge	disulfide	electrostatic kon	partial covalent bonds	energy Ionisation	Entropy Complex	Number of Residues	Interface Residues	Interface Residues Clashing	Interface Residues VdW Clashing	Interface Residues BB Clashing
+./2vgb_fixed_Repair.pdb	A	B	47.7419	51.1741	-40.0987	-14.1126	-22.3084	-26.5349	-5.47424	33.5096	-36.0602	2.16084	24.0271	4.91781	0	0	0	0.33985	6.59814	-0.0420007	0	0	-0.521426	0	2.22045e-16	2.384	2068	67	0	0	0
+./2vgb_fixed_Repair.pdb	A	C	47.74	53.18	-71.173	-14.563	-28.4863	-53.7959	-9.7568	67.339	-74.8996	4.13855	36.9907	4.50989	0	0	0	0.652091	15.5114	-0.682351	0	0	-2.66668	0	0.0473194	2.384	2068	141	0	0	0
+./2vgb_fixed_Repair.pdb	A	D	47.74	55.70	1.18608	1.02318e-12	-1.42109e-13	-0.0725149	0.778484	0.014543	-0.153995	1.42109e-14	0.158141	3.18323e-12	0	0	0	-1.42109e-14	-5.11591e-13	-0.00788664	0	0	0.469311	0	2.22045e-16	2.384	2068	3	0	0	0
+./2vgb_fixed_Repair.pdb	B	C	51.17	53.18	1.21576	5.68434e-14	-3.69482e-13	-0.0886812	0.668803	0.162447	-0.18761	-7.10543e-14	0.161093	2.16005e-12	0	0	0	2.84217e-14	-7.38964e-13	-0.00650736	0	0	0.506211	0	0	2.384	2068	3	0	0	0
+./2vgb_fixed_Repair.pdb	B	D	51.17	55.70	-74.588	-13.4587	-25.6889	-50.6703	-9.92213	62.3989	-71.864	3.57629	31.2298	1.68482	0	0	0	0.943663	15.5266	-0.198059	0	0	-2.66427	0	0.0448318	2.384	2068	137	0	0	0
+./2vgb_fixed_Repair.pdb	C	D	53.18	55.70	-38.0437	-11.549	-19.0257	-27.7578	-6.28403	36.0999	-37.6119	1.44598	21.5854	5.31637	0	0	0	0.376445	5.96397	-0.0277208	0	0	-0.611669	0	4.44089e-16	2.384	2068	67	0	0	0

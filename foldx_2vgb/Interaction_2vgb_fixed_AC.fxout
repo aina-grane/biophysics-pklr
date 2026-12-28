@@ -1,0 +1,15 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: batch
+Output type: AnalyseComplex
+Pdb	Group1	Group2	IntraclashesGroup1	IntraclashesGroup2	Interaction Energy	Backbone Hbond	Sidechain Hbond	Van der Waals	Electrostatics	Solvation Polar	Solvation Hydrophobic	Van der Waals clashes	entropy sidechain	entropy mainchain	sloop_entropy	mloop_entropy	cis_bond	torsional clash	backbone clash	helix dipole	water bridge	disulfide	electrostatic kon	partial covalent bonds	energy Ionisation	Entropy Complex	Number of Residues	Interface Residues	Interface Residues Clashing	Interface Residues VdW Clashing	Interface Residues BB Clashing
+./2vgb_fixed.pdb	A	B	124.43	135.922	-11.4782	-12.7799	-6.48188	-28.2506	-1.4122	39.5879	-36.4476	8.08226	20.2358	6.27935	0	0	0	0.47149	6.11938	-0.0371178	0	0	-0.725846	0	-4.44089e-16	2.384	2068	68	2	2	0
+./2vgb_fixed.pdb	A	C	124.43	131.31	-50.4331	-10.7258	-23.9803	-54.2601	-12.2883	72.5793	-75.18	11.6758	40.2464	4.58587	0	0	0	1.15921	17.2454	-0.699337	0	0	-3.586	0	0.0401703	2.384	2068	139	1	1	0
+./2vgb_fixed.pdb	A	D	124.43	136.74	0.953728	4.54747e-13	-1.27898e-13	-0.123999	0.5069	0.323184	-0.191237	-5.68434e-14	0.0979424	2.27374e-12	0	0	0	-6.39488e-14	-1.36424e-12	-0.00239824	0	0	0.343335	0	-2.22045e-16	2.384	2068	2	0	0	0
+./2vgb_fixed.pdb	B	C	135.92	131.31	1.11287	-3.41061e-13	8.52651e-14	-0.162733	0.553529	0.406855	-0.208218	-5.68434e-14	0.149645	2.6148e-12	0	0	0	7.10543e-15	-6.82121e-13	-0.00149137	0	0	0.375281	0	5.55112e-16	2.384	2068	2	0	0	0
+./2vgb_fixed.pdb	B	D	135.92	136.74	-61.2228	-12.1649	-24.3207	-52.4621	-12.9074	68.7097	-73.2245	6.73443	37.8767	2.81177	0	0	0	1.61363	17.6278	-0.16332	0	0	-3.77523	0	0.0491969	2.384	2068	138	0	0	0
+./2vgb_fixed.pdb	C	D	131.31	136.74	-10.9496	-10.547	-7.14759	-29.5662	-0.623355	41.2218	-38.3149	6.59693	21.9536	5.6618	0	0	0	0.611662	5.70808	-0.036071	0	0	-0.760191	0	-1.11022e-16	2.384	2068	68	0	0	0

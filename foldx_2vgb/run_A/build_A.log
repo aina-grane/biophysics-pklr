@@ -1,0 +1,816 @@
+nohup: ignoring input
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+ *** THIS IS AN IMPORTANT MESSAGE: 
+ >> External parametrized molecules were detected...
+ >> Final energetic values will depend of the correct parametrization of this molecules. 
+
+
+getInstances
+getInstances
+getInstances
+getInstances
+1 models read: Aonly.pdb
+getInstances
+getInstances
+1 models read: Aonly.pdb
+
+BackHbond       =               -396.21
+SideHbond       =               -172.03
+Energy_VdW      =               -579.55
+Electro         =               -31.50
+Energy_SolvP    =               799.13
+Energy_SolvH    =               -758.51
+Energy_vdwclash =               27.82
+energy_torsion  =               20.67
+backbone_vdwclash=              397.50
+Entropy_sidec   =               299.65
+Entropy_mainc   =               812.09
+water bonds     =               0.00
+helix dipole    =               -2.56
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             1.73
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  20.74
+
+
+BackHbond       =               -396.21
+SideHbond       =               -172.03
+Energy_VdW      =               -579.55
+Electro         =               -31.50
+Energy_SolvP    =               799.13
+Energy_SolvH    =               -758.51
+Energy_vdwclash =               27.82
+energy_torsion  =               20.67
+backbone_vdwclash=              397.50
+Entropy_sidec   =               299.65
+Entropy_mainc   =               812.09
+water bonds     =               0.00
+helix dipole    =               -2.56
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             1.73
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  20.74
+
+Starting BuildModel
+Reading QA60A;
+Reading TA68A;
+Reading FA69A;
+Reading LA70A;
+Reading LA73A;
+Reading CA74A;
+Reading LA75A;
+Reading LA76A;
+Reading DA77A;
+Reading IA78A;
+Reading DA79A;
+Reading EA81A;
+Reading PA82A;
+Reading KA179A;
+Reading YA218A;
+Reading DA221A;
+Reading LA223A;
+Reading NA242A;
+Reading VA320A;
+Reading KA321A;
+Reading RA337A;
+Reading IA342A;
+Reading IA344A;
+Reading EA347A;
+Reading KA348A;
+Reading VA349A;
+Reading FA350A;
+Reading LA351A;
+Reading QA353A;
+Reading KA354A;
+Reading MA355A;
+Reading RA359A;
+Reading NA361A;
+Reading LA362A;
+Reading TA371A;
+Reading QA372A;
+Reading MA373A;
+Reading EA375A;
+Reading SA376A;
+Reading KA380A;
+Reading PA381A;
+Reading RA382A;
+Reading PA383A;
+Reading TA384A;
+Reading RA385A;
+Reading EA387A;
+Reading TA388A;
+Reading SA389A;
+Reading DA390A;
+Reading NA393A;
+Reading LA396A;
+Reading DA397A;
+Reading MA420A;
+Reading IA424A;
+Reading EA427A;
+Reading YA433A;
+Reading QA436A;
+Reading LA437A;
+Reading EA440A;
+Reading LA441A;
+Reading RA443A;
+Residue to Mutate GLNA60 has residue index 3
+Residue to Mutate THRA68 has residue index 11
+Residue to Mutate PHEA69 has residue index 12
+Residue to Mutate LEUA70 has residue index 13
+Residue to Mutate LEUA73 has residue index 16
+Residue to Mutate CYSA74 has residue index 17
+Residue to Mutate LEUA75 has residue index 18
+Residue to Mutate LEUA76 has residue index 19
+Residue to Mutate ASPA77 has residue index 20
+Residue to Mutate ILEA78 has residue index 21
+Residue to Mutate ASPA79 has residue index 22
+Residue to Mutate GLUA81 has residue index 24
+Residue to Mutate PROA82 has residue index 25
+Residue to Mutate LYSA179 has residue index 122
+Residue to Mutate TYRA218 has residue index 161
+Residue to Mutate ASPA221 has residue index 164
+Residue to Mutate LEUA223 has residue index 166
+Residue to Mutate ASNA242 has residue index 185
+Residue to Mutate VALA320 has residue index 263
+Residue to Mutate LYSA321 has residue index 264
+Residue to Mutate ARGA337 has residue index 280
+Residue to Mutate ILEA342 has residue index 285
+Residue to Mutate ILEA344 has residue index 287
+Residue to Mutate GLUA347 has residue index 290
+Residue to Mutate LYSA348 has residue index 291
+Residue to Mutate VALA349 has residue index 292
+Residue to Mutate PHEA350 has residue index 293
+Residue to Mutate LEUA351 has residue index 294
+Residue to Mutate GLNA353 has residue index 296
+Residue to Mutate LYSA354 has residue index 297
+Residue to Mutate META355 has residue index 298
+Residue to Mutate ARGA359 has residue index 302
+Residue to Mutate ASNA361 has residue index 304
+Residue to Mutate LEUA362 has residue index 305
+Residue to Mutate THRA371 has residue index 314
+Residue to Mutate GLNA372 has residue index 315
+Residue to Mutate META373 has residue index 316
+Residue to Mutate GLUA375 has residue index 318
+Residue to Mutate SERA376 has residue index 319
+Residue to Mutate LYSA380 has residue index 323
+Residue to Mutate PROA381 has residue index 324
+Residue to Mutate ARGA382 has residue index 325
+Residue to Mutate PROA383 has residue index 326
+Residue to Mutate THRA384 has residue index 327
+Residue to Mutate ARGA385 has residue index 328
+Residue to Mutate GLUA387 has residue index 330
+Residue to Mutate THRA388 has residue index 331
+Residue to Mutate SERA389 has residue index 332
+Residue to Mutate ASPA390 has residue index 333
+Residue to Mutate ASNA393 has residue index 336
+Residue to Mutate LEUA396 has residue index 339
+Residue to Mutate ASPA397 has residue index 340
+Residue to Mutate META420 has residue index 363
+Residue to Mutate ILEA424 has residue index 367
+Residue to Mutate GLUA427 has residue index 370
+Residue to Mutate TYRA433 has residue index 376
+Residue to Mutate GLNA436 has residue index 379
+Residue to Mutate LEUA437 has residue index 380
+Residue to Mutate GLUA440 has residue index 383
+Residue to Mutate LEUA441 has residue index 384
+Residue to Mutate ARGA443 has residue index 386
+Mutating residue = GLNA60 into ALA
+Mutating residue = GLNA60 into ALA
+Mutating residue = GLNA60 into ALA
+Mutating residue = GLNA60 into ALA
+Mutating residue = GLNA60 into ALA
+Mutating residue = THRA68 into ALA
+Mutating residue = THRA68 into ALA
+Mutating residue = THRA68 into ALA
+Mutating residue = THRA68 into ALA
+Mutating residue = THRA68 into ALA
+Mutating residue = PHEA69 into ALA
+Mutating residue = PHEA69 into ALA
+Mutating residue = PHEA69 into ALA
+Mutating residue = PHEA69 into ALA
+Mutating residue = PHEA69 into ALA
+Mutating residue = LEUA70 into ALA
+Mutating residue = LEUA70 into ALA
+Mutating residue = LEUA70 into ALA
+Mutating residue = LEUA70 into ALA
+Mutating residue = LEUA70 into ALA
+Mutating residue = LEUA73 into ALA
+Mutating residue = LEUA73 into ALA
+Mutating residue = LEUA73 into ALA
+Mutating residue = LEUA73 into ALA
+Mutating residue = LEUA73 into ALA
+Mutating residue = CYSA74 into ALA
+Mutating residue = CYSA74 into ALA
+Mutating residue = CYSA74 into ALA
+Mutating residue = CYSA74 into ALA
+Mutating residue = CYSA74 into ALA
+Mutating residue = LEUA75 into ALA
+Mutating residue = LEUA75 into ALA
+Mutating residue = LEUA75 into ALA
+Mutating residue = LEUA75 into ALA
+Mutating residue = LEUA75 into ALA
+Mutating residue = LEUA76 into ALA
+Mutating residue = LEUA76 into ALA
+Mutating residue = LEUA76 into ALA
+Mutating residue = LEUA76 into ALA
+Mutating residue = LEUA76 into ALA
+Mutating residue = ASPA77 into ALA
+Mutating residue = ASPA77 into ALA
+Mutating residue = ASPA77 into ALA
+Mutating residue = ASPA77 into ALA
+Mutating residue = ASPA77 into ALA
+Mutating residue = ILEA78 into ALA
+Mutating residue = ILEA78 into ALA
+Mutating residue = ILEA78 into ALA
+Mutating residue = ILEA78 into ALA
+Mutating residue = ILEA78 into ALA
+Mutating residue = ASPA79 into ALA
+Mutating residue = ASPA79 into ALA
+Mutating residue = ASPA79 into ALA
+Mutating residue = ASPA79 into ALA
+Mutating residue = ASPA79 into ALA
+Mutating residue = GLUA81 into ALA
+Mutating residue = GLUA81 into ALA
+Mutating residue = GLUA81 into ALA
+Mutating residue = GLUA81 into ALA
+Mutating residue = GLUA81 into ALA
+Mutating residue = PROA82 into ALA
+Mutating residue = PROA82 into ALA
+Mutating residue = PROA82 into ALA
+Mutating residue = PROA82 into ALA
+Mutating residue = PROA82 into ALA
+Mutating residue = LYSA179 into ALA
+Mutating residue = LYSA179 into ALA
+Mutating residue = LYSA179 into ALA
+Mutating residue = LYSA179 into ALA
+Mutating residue = LYSA179 into ALA
+Mutating residue = TYRA218 into ALA
+Mutating residue = TYRA218 into ALA
+Mutating residue = TYRA218 into ALA
+Mutating residue = TYRA218 into ALA
+Mutating residue = TYRA218 into ALA
+Mutating residue = ASPA221 into ALA
+Mutating residue = ASPA221 into ALA
+Mutating residue = ASPA221 into ALA
+Mutating residue = ASPA221 into ALA
+Mutating residue = ASPA221 into ALA
+Mutating residue = LEUA223 into ALA
+Mutating residue = LEUA223 into ALA
+Mutating residue = LEUA223 into ALA
+Mutating residue = LEUA223 into ALA
+Mutating residue = LEUA223 into ALA
+Mutating residue = ASNA242 into ALA
+Mutating residue = ASNA242 into ALA
+Mutating residue = ASNA242 into ALA
+Mutating residue = ASNA242 into ALA
+Mutating residue = ASNA242 into ALA
+Mutating residue = VALA320 into ALA
+Mutating residue = VALA320 into ALA
+Mutating residue = VALA320 into ALA
+Mutating residue = VALA320 into ALA
+Mutating residue = VALA320 into ALA
+Mutating residue = LYSA321 into ALA
+Mutating residue = LYSA321 into ALA
+Mutating residue = LYSA321 into ALA
+Mutating residue = LYSA321 into ALA
+Mutating residue = LYSA321 into ALA
+Mutating residue = ARGA337 into ALA
+Mutating residue = ARGA337 into ALA
+Mutating residue = ARGA337 into ALA
+Mutating residue = ARGA337 into ALA
+Mutating residue = ARGA337 into ALA
+Mutating residue = ILEA342 into ALA
+Mutating residue = ILEA342 into ALA
+Mutating residue = ILEA342 into ALA
+Mutating residue = ILEA342 into ALA
+Mutating residue = ILEA342 into ALA
+Mutating residue = ILEA344 into ALA
+Mutating residue = ILEA344 into ALA
+Mutating residue = ILEA344 into ALA
+Mutating residue = ILEA344 into ALA
+Mutating residue = ILEA344 into ALA
+Mutating residue = GLUA347 into ALA
+Mutating residue = GLUA347 into ALA
+Mutating residue = GLUA347 into ALA
+Mutating residue = GLUA347 into ALA
+Mutating residue = GLUA347 into ALA
+Mutating residue = LYSA348 into ALA
+Mutating residue = LYSA348 into ALA
+Mutating residue = LYSA348 into ALA
+Mutating residue = LYSA348 into ALA
+Mutating residue = LYSA348 into ALA
+Mutating residue = VALA349 into ALA
+Mutating residue = VALA349 into ALA
+Mutating residue = VALA349 into ALA
+Mutating residue = VALA349 into ALA
+Mutating residue = VALA349 into ALA
+Mutating residue = PHEA350 into ALA
+Mutating residue = PHEA350 into ALA
+Mutating residue = PHEA350 into ALA
+Mutating residue = PHEA350 into ALA
+Mutating residue = PHEA350 into ALA
+Mutating residue = LEUA351 into ALA
+Mutating residue = LEUA351 into ALA
+Mutating residue = LEUA351 into ALA
+Mutating residue = LEUA351 into ALA
+Mutating residue = LEUA351 into ALA
+Mutating residue = GLNA353 into ALA
+Mutating residue = GLNA353 into ALA
+Mutating residue = GLNA353 into ALA
+Mutating residue = GLNA353 into ALA
+Mutating residue = GLNA353 into ALA
+Mutating residue = LYSA354 into ALA
+Mutating residue = LYSA354 into ALA
+Mutating residue = LYSA354 into ALA
+Mutating residue = LYSA354 into ALA
+Mutating residue = LYSA354 into ALA
+Mutating residue = META355 into ALA
+Mutating residue = META355 into ALA
+Mutating residue = META355 into ALA
+Mutating residue = META355 into ALA
+Mutating residue = META355 into ALA
+Mutating residue = ARGA359 into ALA
+Mutating residue = ARGA359 into ALA
+Mutating residue = ARGA359 into ALA
+Mutating residue = ARGA359 into ALA
+Mutating residue = ARGA359 into ALA
+Mutating residue = ASNA361 into ALA
+Mutating residue = ASNA361 into ALA
+Mutating residue = ASNA361 into ALA
+Mutating residue = ASNA361 into ALA
+Mutating residue = ASNA361 into ALA
+Mutating residue = LEUA362 into ALA
+Mutating residue = LEUA362 into ALA
+Mutating residue = LEUA362 into ALA
+Mutating residue = LEUA362 into ALA
+Mutating residue = LEUA362 into ALA
+Mutating residue = THRA371 into ALA
+Mutating residue = THRA371 into ALA
+Mutating residue = THRA371 into ALA
+Mutating residue = THRA371 into ALA
+Mutating residue = THRA371 into ALA
+Mutating residue = GLNA372 into ALA
+Mutating residue = GLNA372 into ALA
+Mutating residue = GLNA372 into ALA
+Mutating residue = GLNA372 into ALA
+Mutating residue = GLNA372 into ALA
+Mutating residue = META373 into ALA
+Mutating residue = META373 into ALA
+Mutating residue = META373 into ALA
+Mutating residue = META373 into ALA
+Mutating residue = META373 into ALA
+Mutating residue = GLUA375 into ALA
+Mutating residue = GLUA375 into ALA
+Mutating residue = GLUA375 into ALA
+Mutating residue = GLUA375 into ALA
+Mutating residue = GLUA375 into ALA
+Mutating residue = SERA376 into ALA
+Mutating residue = SERA376 into ALA
+Mutating residue = SERA376 into ALA
+Mutating residue = SERA376 into ALA
+Mutating residue = SERA376 into ALA
+Mutating residue = LYSA380 into ALA
+Mutating residue = LYSA380 into ALA
+Mutating residue = LYSA380 into ALA
+Mutating residue = LYSA380 into ALA
+Mutating residue = LYSA380 into ALA
+Mutating residue = PROA381 into ALA
+Mutating residue = PROA381 into ALA
+Mutating residue = PROA381 into ALA
+Mutating residue = PROA381 into ALA
+Mutating residue = PROA381 into ALA
+Mutating residue = ARGA382 into ALA
+Mutating residue = ARGA382 into ALA
+Mutating residue = ARGA382 into ALA
+Mutating residue = ARGA382 into ALA
+Mutating residue = ARGA382 into ALA
+Mutating residue = PROA383 into ALA
+Mutating residue = PROA383 into ALA
+Mutating residue = PROA383 into ALA
+Mutating residue = PROA383 into ALA
+Mutating residue = PROA383 into ALA
+Mutating residue = THRA384 into ALA
+Mutating residue = THRA384 into ALA
+Mutating residue = THRA384 into ALA
+Mutating residue = THRA384 into ALA
+Mutating residue = THRA384 into ALA
+Mutating residue = ARGA385 into ALA
+Mutating residue = ARGA385 into ALA
+Mutating residue = ARGA385 into ALA
+Mutating residue = ARGA385 into ALA
+Mutating residue = ARGA385 into ALA
+Mutating residue = GLUA387 into ALA
+Mutating residue = GLUA387 into ALA
+Mutating residue = GLUA387 into ALA
+Mutating residue = GLUA387 into ALA
+Mutating residue = GLUA387 into ALA
+Mutating residue = THRA388 into ALA
+Mutating residue = THRA388 into ALA
+Mutating residue = THRA388 into ALA
+Mutating residue = THRA388 into ALA
+Mutating residue = THRA388 into ALA
+Mutating residue = SERA389 into ALA
+Mutating residue = SERA389 into ALA
+Mutating residue = SERA389 into ALA
+Mutating residue = SERA389 into ALA
+Mutating residue = SERA389 into ALA
+Mutating residue = ASPA390 into ALA
+Mutating residue = ASPA390 into ALA
+Mutating residue = ASPA390 into ALA
+Mutating residue = ASPA390 into ALA
+Mutating residue = ASPA390 into ALA
+Mutating residue = ASNA393 into ALA
+Mutating residue = ASNA393 into ALA
+Mutating residue = ASNA393 into ALA
+Mutating residue = ASNA393 into ALA
+Mutating residue = ASNA393 into ALA
+Mutating residue = LEUA396 into ALA
+Mutating residue = LEUA396 into ALA
+Mutating residue = LEUA396 into ALA
+Mutating residue = LEUA396 into ALA
+Mutating residue = LEUA396 into ALA
+Mutating residue = ASPA397 into ALA
+Mutating residue = ASPA397 into ALA
+Mutating residue = ASPA397 into ALA
+Mutating residue = ASPA397 into ALA
+Mutating residue = ASPA397 into ALA
+Mutating residue = META420 into ALA
+Mutating residue = META420 into ALA
+Mutating residue = META420 into ALA
+Mutating residue = META420 into ALA
+Mutating residue = META420 into ALA
+Mutating residue = ILEA424 into ALA
+Mutating residue = ILEA424 into ALA
+Mutating residue = ILEA424 into ALA
+Mutating residue = ILEA424 into ALA
+Mutating residue = ILEA424 into ALA
+Mutating residue = GLUA427 into ALA
+Mutating residue = GLUA427 into ALA
+Mutating residue = GLUA427 into ALA
+Mutating residue = GLUA427 into ALA
+Mutating residue = GLUA427 into ALA
+Mutating residue = TYRA433 into ALA
+Mutating residue = TYRA433 into ALA
+Mutating residue = TYRA433 into ALA
+Mutating residue = TYRA433 into ALA
+Mutating residue = TYRA433 into ALA
+Mutating residue = GLNA436 into ALA
+Mutating residue = GLNA436 into ALA
+Mutating residue = GLNA436 into ALA
+Mutating residue = GLNA436 into ALA
+Mutating residue = GLNA436 into ALA
+Mutating residue = LEUA437 into ALA
+Mutating residue = LEUA437 into ALA
+Mutating residue = LEUA437 into ALA
+Mutating residue = LEUA437 into ALA
+Mutating residue = LEUA437 into ALA
+Mutating residue = GLUA440 into ALA
+Mutating residue = GLUA440 into ALA
+Mutating residue = GLUA440 into ALA
+Mutating residue = GLUA440 into ALA
+Mutating residue = GLUA440 into ALA
+Mutating residue = LEUA441 into ALA
+Mutating residue = LEUA441 into ALA
+Mutating residue = LEUA441 into ALA
+Mutating residue = LEUA441 into ALA
+Mutating residue = LEUA441 into ALA
+Mutating residue = ARGA443 into ALA
+Mutating residue = ARGA443 into ALA
+Mutating residue = ARGA443 into ALA
+Mutating residue = ARGA443 into ALA
+Mutating residue = ARGA443 into ALA
+getInstances
+Your file run OK
+End time of FoldX: Mon Dec 28 22:09:10 2026
+Total time spend: 1191.62 seconds.
+validated file "Aonly_1_0.pdb" => successfully finished
+validated file "Aonly_1_1.pdb" => successfully finished
+validated file "Aonly_1_2.pdb" => successfully finished
+validated file "Aonly_1_3.pdb" => successfully finished
+validated file "Aonly_1_4.pdb" => successfully finished
+validated file "Aonly_2_0.pdb" => successfully finished
+validated file "Aonly_2_1.pdb" => successfully finished
+validated file "Aonly_2_2.pdb" => successfully finished
+validated file "Aonly_2_3.pdb" => successfully finished
+validated file "Aonly_2_4.pdb" => successfully finished
+validated file "Aonly_3_0.pdb" => successfully finished
+validated file "Aonly_3_1.pdb" => successfully finished
+validated file "Aonly_3_2.pdb" => successfully finished
+validated file "Aonly_3_3.pdb" => successfully finished
+validated file "Aonly_3_4.pdb" => successfully finished
+validated file "Aonly_4_0.pdb" => successfully finished
+validated file "Aonly_4_1.pdb" => successfully finished
+validated file "Aonly_4_2.pdb" => successfully finished
+validated file "Aonly_4_3.pdb" => successfully finished
+validated file "Aonly_4_4.pdb" => successfully finished
+validated file "Aonly_5_0.pdb" => successfully finished
+validated file "Aonly_5_1.pdb" => successfully finished
+validated file "Aonly_5_2.pdb" => successfully finished
+validated file "Aonly_5_3.pdb" => successfully finished
+validated file "Aonly_5_4.pdb" => successfully finished
+validated file "Aonly_6_0.pdb" => successfully finished
+validated file "Aonly_6_1.pdb" => successfully finished
+validated file "Aonly_6_2.pdb" => successfully finished
+validated file "Aonly_6_3.pdb" => successfully finished
+validated file "Aonly_6_4.pdb" => successfully finished
+validated file "Aonly_7_0.pdb" => successfully finished
+validated file "Aonly_7_1.pdb" => successfully finished
+validated file "Aonly_7_2.pdb" => successfully finished
+validated file "Aonly_7_3.pdb" => successfully finished
+validated file "Aonly_7_4.pdb" => successfully finished
+validated file "Aonly_8_0.pdb" => successfully finished
+validated file "Aonly_8_1.pdb" => successfully finished
+validated file "Aonly_8_2.pdb" => successfully finished
+validated file "Aonly_8_3.pdb" => successfully finished
+validated file "Aonly_8_4.pdb" => successfully finished
+validated file "Aonly_9_0.pdb" => successfully finished
+validated file "Aonly_9_1.pdb" => successfully finished
+validated file "Aonly_9_2.pdb" => successfully finished
+validated file "Aonly_9_3.pdb" => successfully finished
+validated file "Aonly_9_4.pdb" => successfully finished
+validated file "Aonly_10_0.pdb" => successfully finished
+validated file "Aonly_10_1.pdb" => successfully finished
+validated file "Aonly_10_2.pdb" => successfully finished
+validated file "Aonly_10_3.pdb" => successfully finished
+validated file "Aonly_10_4.pdb" => successfully finished
+validated file "Aonly_11_0.pdb" => successfully finished
+validated file "Aonly_11_1.pdb" => successfully finished
+validated file "Aonly_11_2.pdb" => successfully finished
+validated file "Aonly_11_3.pdb" => successfully finished
+validated file "Aonly_11_4.pdb" => successfully finished
+validated file "Aonly_12_0.pdb" => successfully finished
+validated file "Aonly_12_1.pdb" => successfully finished
+validated file "Aonly_12_2.pdb" => successfully finished
+validated file "Aonly_12_3.pdb" => successfully finished
+validated file "Aonly_12_4.pdb" => successfully finished
+validated file "Aonly_13_0.pdb" => successfully finished
+validated file "Aonly_13_1.pdb" => successfully finished
+validated file "Aonly_13_2.pdb" => successfully finished
+validated file "Aonly_13_3.pdb" => successfully finished
+validated file "Aonly_13_4.pdb" => successfully finished
+validated file "Aonly_14_0.pdb" => successfully finished
+validated file "Aonly_14_1.pdb" => successfully finished
+validated file "Aonly_14_2.pdb" => successfully finished
+validated file "Aonly_14_3.pdb" => successfully finished
+validated file "Aonly_14_4.pdb" => successfully finished
+validated file "Aonly_15_0.pdb" => successfully finished
+validated file "Aonly_15_1.pdb" => successfully finished
+validated file "Aonly_15_2.pdb" => successfully finished
+validated file "Aonly_15_3.pdb" => successfully finished
+validated file "Aonly_15_4.pdb" => successfully finished
+validated file "Aonly_16_0.pdb" => successfully finished
+validated file "Aonly_16_1.pdb" => successfully finished
+validated file "Aonly_16_2.pdb" => successfully finished
+validated file "Aonly_16_3.pdb" => successfully finished
+validated file "Aonly_16_4.pdb" => successfully finished
+validated file "Aonly_17_0.pdb" => successfully finished
+validated file "Aonly_17_1.pdb" => successfully finished
+validated file "Aonly_17_2.pdb" => successfully finished
+validated file "Aonly_17_3.pdb" => successfully finished
+validated file "Aonly_17_4.pdb" => successfully finished
+validated file "Aonly_18_0.pdb" => successfully finished
+validated file "Aonly_18_1.pdb" => successfully finished
+validated file "Aonly_18_2.pdb" => successfully finished
+validated file "Aonly_18_3.pdb" => successfully finished
+validated file "Aonly_18_4.pdb" => successfully finished
+validated file "Aonly_19_0.pdb" => successfully finished
+validated file "Aonly_19_1.pdb" => successfully finished
+validated file "Aonly_19_2.pdb" => successfully finished
+validated file "Aonly_19_3.pdb" => successfully finished
+validated file "Aonly_19_4.pdb" => successfully finished
+validated file "Aonly_20_0.pdb" => successfully finished
+validated file "Aonly_20_1.pdb" => successfully finished
+validated file "Aonly_20_2.pdb" => successfully finished
+validated file "Aonly_20_3.pdb" => successfully finished
+validated file "Aonly_20_4.pdb" => successfully finished
+validated file "Aonly_21_0.pdb" => successfully finished
+validated file "Aonly_21_1.pdb" => successfully finished
+validated file "Aonly_21_2.pdb" => successfully finished
+validated file "Aonly_21_3.pdb" => successfully finished
+validated file "Aonly_21_4.pdb" => successfully finished
+validated file "Aonly_22_0.pdb" => successfully finished
+validated file "Aonly_22_1.pdb" => successfully finished
+validated file "Aonly_22_2.pdb" => successfully finished
+validated file "Aonly_22_3.pdb" => successfully finished
+validated file "Aonly_22_4.pdb" => successfully finished
+validated file "Aonly_23_0.pdb" => successfully finished
+validated file "Aonly_23_1.pdb" => successfully finished
+validated file "Aonly_23_2.pdb" => successfully finished
+validated file "Aonly_23_3.pdb" => successfully finished
+validated file "Aonly_23_4.pdb" => successfully finished
+validated file "Aonly_24_0.pdb" => successfully finished
+validated file "Aonly_24_1.pdb" => successfully finished
+validated file "Aonly_24_2.pdb" => successfully finished
+validated file "Aonly_24_3.pdb" => successfully finished
+validated file "Aonly_24_4.pdb" => successfully finished
+validated file "Aonly_25_0.pdb" => successfully finished
+validated file "Aonly_25_1.pdb" => successfully finished
+validated file "Aonly_25_2.pdb" => successfully finished
+validated file "Aonly_25_3.pdb" => successfully finished
+validated file "Aonly_25_4.pdb" => successfully finished
+validated file "Aonly_26_0.pdb" => successfully finished
+validated file "Aonly_26_1.pdb" => successfully finished
+validated file "Aonly_26_2.pdb" => successfully finished
+validated file "Aonly_26_3.pdb" => successfully finished
+validated file "Aonly_26_4.pdb" => successfully finished
+validated file "Aonly_27_0.pdb" => successfully finished
+validated file "Aonly_27_1.pdb" => successfully finished
+validated file "Aonly_27_2.pdb" => successfully finished
+validated file "Aonly_27_3.pdb" => successfully finished
+validated file "Aonly_27_4.pdb" => successfully finished
+validated file "Aonly_28_0.pdb" => successfully finished
+validated file "Aonly_28_1.pdb" => successfully finished
+validated file "Aonly_28_2.pdb" => successfully finished
+validated file "Aonly_28_3.pdb" => successfully finished
+validated file "Aonly_28_4.pdb" => successfully finished
+validated file "Aonly_29_0.pdb" => successfully finished
+validated file "Aonly_29_1.pdb" => successfully finished
+validated file "Aonly_29_2.pdb" => successfully finished
+validated file "Aonly_29_3.pdb" => successfully finished
+validated file "Aonly_29_4.pdb" => successfully finished
+validated file "Aonly_30_0.pdb" => successfully finished
+validated file "Aonly_30_1.pdb" => successfully finished
+validated file "Aonly_30_2.pdb" => successfully finished
+validated file "Aonly_30_3.pdb" => successfully finished
+validated file "Aonly_30_4.pdb" => successfully finished
+validated file "Aonly_31_0.pdb" => successfully finished
+validated file "Aonly_31_1.pdb" => successfully finished
+validated file "Aonly_31_2.pdb" => successfully finished
+validated file "Aonly_31_3.pdb" => successfully finished
+validated file "Aonly_31_4.pdb" => successfully finished
+validated file "Aonly_32_0.pdb" => successfully finished
+validated file "Aonly_32_1.pdb" => successfully finished
+validated file "Aonly_32_2.pdb" => successfully finished
+validated file "Aonly_32_3.pdb" => successfully finished
+validated file "Aonly_32_4.pdb" => successfully finished
+validated file "Aonly_33_0.pdb" => successfully finished
+validated file "Aonly_33_1.pdb" => successfully finished
+validated file "Aonly_33_2.pdb" => successfully finished
+validated file "Aonly_33_3.pdb" => successfully finished
+validated file "Aonly_33_4.pdb" => successfully finished
+validated file "Aonly_34_0.pdb" => successfully finished
+validated file "Aonly_34_1.pdb" => successfully finished
+validated file "Aonly_34_2.pdb" => successfully finished
+validated file "Aonly_34_3.pdb" => successfully finished
+validated file "Aonly_34_4.pdb" => successfully finished
+validated file "Aonly_35_0.pdb" => successfully finished
+validated file "Aonly_35_1.pdb" => successfully finished
+validated file "Aonly_35_2.pdb" => successfully finished
+validated file "Aonly_35_3.pdb" => successfully finished
+validated file "Aonly_35_4.pdb" => successfully finished
+validated file "Aonly_36_0.pdb" => successfully finished
+validated file "Aonly_36_1.pdb" => successfully finished
+validated file "Aonly_36_2.pdb" => successfully finished
+validated file "Aonly_36_3.pdb" => successfully finished
+validated file "Aonly_36_4.pdb" => successfully finished
+validated file "Aonly_37_0.pdb" => successfully finished
+validated file "Aonly_37_1.pdb" => successfully finished
+validated file "Aonly_37_2.pdb" => successfully finished
+validated file "Aonly_37_3.pdb" => successfully finished
+validated file "Aonly_37_4.pdb" => successfully finished
+validated file "Aonly_38_0.pdb" => successfully finished
+validated file "Aonly_38_1.pdb" => successfully finished
+validated file "Aonly_38_2.pdb" => successfully finished
+validated file "Aonly_38_3.pdb" => successfully finished
+validated file "Aonly_38_4.pdb" => successfully finished
+validated file "Aonly_39_0.pdb" => successfully finished
+validated file "Aonly_39_1.pdb" => successfully finished
+validated file "Aonly_39_2.pdb" => successfully finished
+validated file "Aonly_39_3.pdb" => successfully finished
+validated file "Aonly_39_4.pdb" => successfully finished
+validated file "Aonly_40_0.pdb" => successfully finished
+validated file "Aonly_40_1.pdb" => successfully finished
+validated file "Aonly_40_2.pdb" => successfully finished
+validated file "Aonly_40_3.pdb" => successfully finished
+validated file "Aonly_40_4.pdb" => successfully finished
+validated file "Aonly_41_0.pdb" => successfully finished
+validated file "Aonly_41_1.pdb" => successfully finished
+validated file "Aonly_41_2.pdb" => successfully finished
+validated file "Aonly_41_3.pdb" => successfully finished
+validated file "Aonly_41_4.pdb" => successfully finished
+validated file "Aonly_42_0.pdb" => successfully finished
+validated file "Aonly_42_1.pdb" => successfully finished
+validated file "Aonly_42_2.pdb" => successfully finished
+validated file "Aonly_42_3.pdb" => successfully finished
+validated file "Aonly_42_4.pdb" => successfully finished
+validated file "Aonly_43_0.pdb" => successfully finished
+validated file "Aonly_43_1.pdb" => successfully finished
+validated file "Aonly_43_2.pdb" => successfully finished
+validated file "Aonly_43_3.pdb" => successfully finished
+validated file "Aonly_43_4.pdb" => successfully finished
+validated file "Aonly_44_0.pdb" => successfully finished
+validated file "Aonly_44_1.pdb" => successfully finished
+validated file "Aonly_44_2.pdb" => successfully finished
+validated file "Aonly_44_3.pdb" => successfully finished
+validated file "Aonly_44_4.pdb" => successfully finished
+validated file "Aonly_45_0.pdb" => successfully finished
+validated file "Aonly_45_1.pdb" => successfully finished
+validated file "Aonly_45_2.pdb" => successfully finished
+validated file "Aonly_45_3.pdb" => successfully finished
+validated file "Aonly_45_4.pdb" => successfully finished
+validated file "Aonly_46_0.pdb" => successfully finished
+validated file "Aonly_46_1.pdb" => successfully finished
+validated file "Aonly_46_2.pdb" => successfully finished
+validated file "Aonly_46_3.pdb" => successfully finished
+validated file "Aonly_46_4.pdb" => successfully finished
+validated file "Aonly_47_0.pdb" => successfully finished
+validated file "Aonly_47_1.pdb" => successfully finished
+validated file "Aonly_47_2.pdb" => successfully finished
+validated file "Aonly_47_3.pdb" => successfully finished
+validated file "Aonly_47_4.pdb" => successfully finished
+validated file "Aonly_48_0.pdb" => successfully finished
+validated file "Aonly_48_1.pdb" => successfully finished
+validated file "Aonly_48_2.pdb" => successfully finished
+validated file "Aonly_48_3.pdb" => successfully finished
+validated file "Aonly_48_4.pdb" => successfully finished
+validated file "Aonly_49_0.pdb" => successfully finished
+validated file "Aonly_49_1.pdb" => successfully finished
+validated file "Aonly_49_2.pdb" => successfully finished
+validated file "Aonly_49_3.pdb" => successfully finished
+validated file "Aonly_49_4.pdb" => successfully finished
+validated file "Aonly_50_0.pdb" => successfully finished
+validated file "Aonly_50_1.pdb" => successfully finished
+validated file "Aonly_50_2.pdb" => successfully finished
+validated file "Aonly_50_3.pdb" => successfully finished
+validated file "Aonly_50_4.pdb" => successfully finished
+validated file "Aonly_51_0.pdb" => successfully finished
+validated file "Aonly_51_1.pdb" => successfully finished
+validated file "Aonly_51_2.pdb" => successfully finished
+validated file "Aonly_51_3.pdb" => successfully finished
+validated file "Aonly_51_4.pdb" => successfully finished
+validated file "Aonly_52_0.pdb" => successfully finished
+validated file "Aonly_52_1.pdb" => successfully finished
+validated file "Aonly_52_2.pdb" => successfully finished
+validated file "Aonly_52_3.pdb" => successfully finished
+validated file "Aonly_52_4.pdb" => successfully finished
+validated file "Aonly_53_0.pdb" => successfully finished
+validated file "Aonly_53_1.pdb" => successfully finished
+validated file "Aonly_53_2.pdb" => successfully finished
+validated file "Aonly_53_3.pdb" => successfully finished
+validated file "Aonly_53_4.pdb" => successfully finished
+validated file "Aonly_54_0.pdb" => successfully finished
+validated file "Aonly_54_1.pdb" => successfully finished
+validated file "Aonly_54_2.pdb" => successfully finished
+validated file "Aonly_54_3.pdb" => successfully finished
+validated file "Aonly_54_4.pdb" => successfully finished
+validated file "Aonly_55_0.pdb" => successfully finished
+validated file "Aonly_55_1.pdb" => successfully finished
+validated file "Aonly_55_2.pdb" => successfully finished
+validated file "Aonly_55_3.pdb" => successfully finished
+validated file "Aonly_55_4.pdb" => successfully finished
+validated file "Aonly_56_0.pdb" => successfully finished
+validated file "Aonly_56_1.pdb" => successfully finished
+validated file "Aonly_56_2.pdb" => successfully finished
+validated file "Aonly_56_3.pdb" => successfully finished
+validated file "Aonly_56_4.pdb" => successfully finished
+validated file "Aonly_57_0.pdb" => successfully finished
+validated file "Aonly_57_1.pdb" => successfully finished
+validated file "Aonly_57_2.pdb" => successfully finished
+validated file "Aonly_57_3.pdb" => successfully finished
+validated file "Aonly_57_4.pdb" => successfully finished
+validated file "Aonly_58_0.pdb" => successfully finished
+validated file "Aonly_58_1.pdb" => successfully finished
+validated file "Aonly_58_2.pdb" => successfully finished
+validated file "Aonly_58_3.pdb" => successfully finished
+validated file "Aonly_58_4.pdb" => successfully finished
+validated file "Aonly_59_0.pdb" => successfully finished
+validated file "Aonly_59_1.pdb" => successfully finished
+validated file "Aonly_59_2.pdb" => successfully finished
+validated file "Aonly_59_3.pdb" => successfully finished
+validated file "Aonly_59_4.pdb" => successfully finished
+validated file "Aonly_60_0.pdb" => successfully finished
+validated file "Aonly_60_1.pdb" => successfully finished
+validated file "Aonly_60_2.pdb" => successfully finished
+validated file "Aonly_60_3.pdb" => successfully finished
+validated file "Aonly_60_4.pdb" => successfully finished
+validated file "Aonly_61_0.pdb" => successfully finished
+validated file "Aonly_61_1.pdb" => successfully finished
+validated file "Aonly_61_2.pdb" => successfully finished
+validated file "Aonly_61_3.pdb" => successfully finished
+validated file "Aonly_61_4.pdb" => successfully finished
+Cleaning BuildModel...DONE

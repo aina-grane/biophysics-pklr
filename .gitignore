@@ -5,3 +5,10 @@ yasaraPlugin.zip
 molecules/
 foldx_2vgb/repair.log
 foldx_2vgb/2mut/
+*_1_*.pdb
+WT_*.pdb
+PdbList_*.fxout
+AC_*.pdb
+Aonly_*.pdb
+WT_*.pdb
+molecules
